@@ -1,4 +1,4 @@
-At ITM University (Gwalior), the annual B.Tech fee structure varies depending on your chosen specialization:
+At LNCT University (Gwalior), the annual B.Tech fee structure varies depending on your chosen specialization:
 
 B.Tech Annual & Total Fees (ITM University Gwalior)
 
